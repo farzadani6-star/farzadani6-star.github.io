@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.farzadani6_star.twa",
+        "sha256_cert_fingerprints": ["18:00:93:F5:FB:8C:8A:94:E0:C3:B5:F9:5B:6A:99:0D:AE:79:4A:CC:6D:EA:74:A0:F2:E7:CF:A6:C2:9A:8B:0D"]
+      }
+    }]
